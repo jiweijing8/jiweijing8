@@ -1,8 +1,9 @@
 # Hi, I'm 纪伟靖 (Weijing Ji) ⚖️
 
 LLM candidate in International Commercial Law @ King's College London (2025–2026)
-LLB, Soochow University KoGuan Law School · 法律职业资格证A证
-Targeting in-house legal roles in cross-border business and 法务管培生 programs.
+LLB, Soochow University (2021-2025) 
+PRC Legal Professional Qualification Certificate · A Certificate
+
 
 ## 🎯 Focus Areas
 - Cross-border contract review and risk control (NDA, service agreements, forfaiting, framework agreements)
@@ -23,7 +24,7 @@ Westlaw-style research: 威科先行 · 北大法宝 · 裁判文书网 · EUR-L
 Office: PowerPoint · Teams · Outlook · Photoshop
 
 ## 🌐 Languages
-中文（母语）· English（IELTS 7.5, legal reading & writing）
+Chinese · Native· English（IELTS 7.5, legal reading & writing）
 
 ## 📫 Contact
 Email: [jiweijing8@gmail.com] 
