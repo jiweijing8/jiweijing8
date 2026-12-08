@@ -1,4 +1,4 @@
-# Hi, I'm 纪伟靖 (Weijing Ji) ⚖️
+# Hi, I'm Soya ⚖️
 
 LLM candidate in International Commercial Law @ King's College London (2025–2026)
 LLB, Soochow University (2021-2025) 
@@ -20,7 +20,7 @@ PRC Legal Professional Qualification Certificate · A Certificate
   Case analysis, legal aid fieldwork covering 113 local businesses
 
 ## 🧰 Tools
-Westlaw-style research: 威科先行 · 北大法宝 · 裁判文书网 · EUR-Lex
+Westlaw-style research: Westlaw · LexisNexis · EUR-Lex
 Office: PowerPoint · Teams · Outlook · Photoshop
 
 ## 🌐 Languages
