@@ -1,6 +1,6 @@
 # Hi, I'm Soya ⚖️
 
-LLM candidate in International Commercial Law @ King's College London (2025–2026)
+LLM candidate in International Business Law @ King's College London (2025–2026)
 LLB, Soochow University (2021-2025) 
 PRC Legal Professional Qualification Certificate · A Certificate
 
